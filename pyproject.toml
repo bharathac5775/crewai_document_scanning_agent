@@ -1,0 +1,21 @@
+[project]
+name = "crewai-document-scanning-agent"
+version = "0.1.0"
+description = "AI Agent that reads internal organization documents using CrewAI and Gemma 4 via Ollama"
+authors = [{ name = "Bharath", email = "bharathac5775@gmail.com" }]
+requires-python = ">=3.10,<=3.13"
+dependencies = [
+    "crewai[tools]>=0.152.0",
+    "ollama",
+]
+
+[project.scripts]
+crewai_document_scanning_agent = "crewai_document_scanning_agent.main:run"
+run_crew = "crewai_document_scanning_agent.main:run"
+train = "crewai_document_scanning_agent.main:train"
+replay = "crewai_document_scanning_agent.main:replay"
+test = "crewai_document_scanning_agent.main:test"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

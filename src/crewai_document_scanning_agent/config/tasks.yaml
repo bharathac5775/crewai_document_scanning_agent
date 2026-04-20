@@ -1,0 +1,18 @@
+answer_question_task:
+  description: >
+    Answer the user question about the AIOps Agentic Self-Healing Kubernetes Platform
+    using the platform documentation as your knowledge source.
+
+    Question: {question}
+
+    Instructions:
+    - Only answer based on the content available in the platform documentation.
+    - If the answer is not found in the documentation, clearly state that.
+    - Reference specific sections, components, or configuration files when possible.
+    - For architecture questions, describe the flow and component interactions.
+    - For deployment questions, mention relevant Kubernetes manifests and commands.
+  expected_output: >
+    A clear, accurate, and comprehensive answer about the AIOps platform based on
+    the documentation, including references to specific components, files, or
+    configuration details where applicable.
+  agent: document_analyst
