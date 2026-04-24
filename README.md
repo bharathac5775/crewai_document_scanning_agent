@@ -53,7 +53,7 @@ source .aisandbox/bin/activate
 ### Step 2: Install CrewAI
 
 ```bash
-pip install crewai[tools] uv
+pip install crewai[tools] uv ollama
 ```
 
 ### Step 3: Create the Crew Project (already done — for reference)
@@ -222,6 +222,10 @@ You will be prompted to type your question, and the agent will answer based on t
 | `crewai train <n_iterations> <filename>` | Train the crew for n iterations |
 | `crewai replay <task_id>` | Replay a specific task execution |
 | `crewai test <n_iterations> <model_name>` | Test crew execution |
+
+## Architecture
+
+![Architecture](result/architecture.png)
 
 ## How It Works
 
